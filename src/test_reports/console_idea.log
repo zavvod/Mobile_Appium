@@ -1,0 +1,6 @@
+IDEA logging to: console_idea.log
+APPIUM logging to: console_appium.log
+Device logcat logging started to: console_device.log with level: E
+Appium running: false
+мар. 02, 2026 5:11:58 PM remindly.core.EmulatorHelper stop_appium
+WARNING: Appium service was not running.

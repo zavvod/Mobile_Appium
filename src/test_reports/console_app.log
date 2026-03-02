@@ -1,0 +1,210 @@
+--------- beginning of system
+02-27 20:41:22.328  2005  2900 W ActivityTaskManager: Force removing ActivityRecord{9b117a2 u0 com.blanyal.remindly/com.blanyal.remindme.MainActivity t28 f}: app died, no saved state
+--------- beginning of main
+02-27 20:41:22.330  2005  2900 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:22.334  2005  2900 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:22.353  2005  2005 W ActivityManager: Unable to start service Intent { act=android.service.appprediction.AppPredictionService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService } U=0: not found
+02-27 20:41:22.353  2005  2005 W RemoteAppPredictionService: could not bind to Intent { act=android.service.appprediction.AppPredictionService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService } using flags 67108865
+02-27 20:41:22.394  2005  2035 W ActivityManager: setHasOverlayUi called on unknown pid: 18882
+02-27 20:41:22.400  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:22.401  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:22.440 10250 10266 W oid.documentsu: Reducing the number of considered missed Gc histogram windows from 300 to 100
+02-27 20:41:22.464 10481 10507 W ssioncontrolle: Reducing the number of considered missed Gc histogram windows from 300 to 100
+02-27 20:41:22.467  2598  2620 W .gms.persisten: Couldn't lock the profile file /data/misc/profiles/cur/0/com.google.android.gms/primary.prof: Failed to lock file '/data/misc/profiles/cur/0/com.google.android.gms/primary.prof': Try again
+02-27 20:41:22.467  2598  2620 W .gms.persisten: Could not forcefully load profile /data/misc/profiles/cur/0/com.google.android.gms/primary.prof
+02-27 20:41:22.479 18838 18863 E appium  : Socket Server failed to open connection.
+02-27 20:41:22.479 18838 18863 E appium  : java.net.SocketException: Socket closed
+02-27 20:41:22.479 18838 18863 E appium  : 	at java.net.PlainSocketImpl.socketAccept(PlainSocketImpl.java:213)
+02-27 20:41:22.479 18838 18863 E appium  : 	at java.net.AbstractPlainSocketImpl.accept(AbstractPlainSocketImpl.java:451)
+02-27 20:41:22.479 18838 18863 E appium  : 	at java.net.ServerSocket.implAccept(ServerSocket.java:547)
+02-27 20:41:22.479 18838 18863 E appium  : 	at java.net.ServerSocket.accept(ServerSocket.java:515)
+02-27 20:41:22.479 18838 18863 E appium  : 	at io.appium.uiautomator2.server.mjpeg.MjpegScreenshotServer.run(MjpegScreenshotServer.java:66)
+--------- beginning of crash
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: FATAL EXCEPTION: Instr: androidx.test.runner.AndroidJUnitRunner
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: Process: io.appium.uiautomator2.server, PID: 18838
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: java.lang.IllegalStateException: UiAutomation not connected!
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: 	at android.app.UiAutomation.throwIfNotConnectedLocked(UiAutomation.java:1198)
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: 	at android.app.UiAutomation.disconnect(UiAutomation.java:294)
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: 	at android.app.Instrumentation.finish(Instrumentation.java:248)
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: 	at androidx.test.runner.MonitoringInstrumentation.finish(MonitoringInstrumentation.java:409)
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:476)
+02-27 20:41:22.496 18838 18859 E AndroidRuntime: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2189)
+02-27 20:41:22.499  2005  2041 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+02-27 20:41:22.539  2005  2327 W ActivityManager: Crash of app io.appium.uiautomator2.server running instrumentation ComponentInfo{io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner}
+02-27 20:41:22.540  2005  2041 W ActivityManager: Error shutting down UiAutomationConnection
+02-27 20:41:22.542  2005 19277 W Binder  : Outgoing transactions from this process must be FLAG_ONEWAY
+02-27 20:41:22.542  2005 19277 W Binder  : java.lang.Throwable
+02-27 20:41:22.542  2005 19277 W Binder  : 	at android.os.BinderProxy.transact(BinderProxy.java:480)
+02-27 20:41:22.542  2005 19277 W Binder  : 	at android.app.IInstrumentationWatcher$Stub$Proxy.instrumentationFinished(IInstrumentationWatcher.java:205)
+02-27 20:41:22.542  2005 19277 W Binder  : 	at com.android.server.am.InstrumentationReporter$MyThread.run(InstrumentationReporter.java:86)
+02-27 20:41:22.558  1812  1812 E adbd    : failed to connect to socket 'tcp:6790': Connection refused
+02-27 20:41:22.598 19278 19278 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+02-27 20:41:22.598 19278 19278 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+02-27 20:41:22.598 19278 19278 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+02-27 20:41:22.587 19278 19278 W app_process: type=1400 audit(0.0:118): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=7350 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+02-27 20:41:22.587 19278 19278 W app_process: type=1400 audit(0.0:120): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=7350 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+02-27 20:41:22.621 19278 19278 W app_process: Unexpected CPU variant for X86 using defaults: x86_64
+02-27 20:41:22.630 19278 19278 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+02-27 20:41:22.647 19292 19292 E tomator2.serve: Unknown bits set in runtime_flags: 0x8000
+02-27 20:41:22.647 19292 19292 W tomator2.serve: Unexpected CPU variant for X86 using defaults: x86_64
+02-27 20:41:22.673 19292 19292 W tomator2.serve: ClassLoaderContext classpath size mismatch. expected=0, found=2 (PCL[]{PCL[/system/framework/android.test.mock.jar*3601177991]{PCL[/system/framework/android.test.base.jar*1299883780]}#PCL[/system/framework/android.test.runner.jar*3312018701]{PCL[/system/framework/android.test.base.jar*1299883780]#PCL[/system/framework/android.test.mock.jar*3601177991]{PCL[/system/framework/android.test.base.jar*1299883780]}}} | PCL[/system/framework/android.test.runner.jar*3312018701:/system/framework/android.test.mock.jar*3601177991])
+02-27 20:41:22.673 19292 19292 W tomator2.serve: ClassLoaderContext classpath size mismatch. expected=0, found=6 (PCL[] | PCL[/system/framework/android.test.runner.jar*3312018701:/system/framework/android.test.mock.jar*3601177991:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk*3951785253:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes2.dex*738772062:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes3.dex*2541251057:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes4.dex*2619343039])
+02-27 20:41:22.674 19292 19292 W tomator2.serve: Found duplicate classes, falling back to extracting from APK : /data/app/io.appium.uiautomator2.server-URmthDrY2d1bvhmYLM-0yQ==/base.apk
+02-27 20:41:22.674 19292 19292 W tomator2.serve: NOTE: This wastes RAM and hurts startup performance.
+02-27 20:41:22.674 19292 19292 W tomator2.serve: Found duplicated class when checking oat files: 'Ljunit/runner/BaseTestRunner;' in /data/app/io.appium.uiautomator2.server-URmthDrY2d1bvhmYLM-0yQ==/base.apk and /system/framework/android.test.runner.jar
+02-27 20:41:22.674 19292 19292 W tomator2.serve: 
+02-27 20:41:22.797 19292 19292 W tomator2.serve: ClassLoaderContext classpath size mismatch. expected=0, found=2 (PCL[]{PCL[/system/framework/android.test.mock.jar*3601177991]{PCL[/system/framework/android.test.base.jar*1299883780]}#PCL[/system/framework/android.test.runner.jar*3312018701]{PCL[/system/framework/android.test.base.jar*1299883780]#PCL[/system/framework/android.test.mock.jar*3601177991]{PCL[/system/framework/android.test.base.jar*1299883780]}}} | PCL[/system/framework/android.test.runner.jar*3312018701:/system/framework/android.test.mock.jar*3601177991];PCL[/system/framework/android.test.runner.jar*3312018701:/system/framework/android.test.mock.jar*3601177991:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk*3951785253:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes2.dex*738772062:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes3.dex*2541251057:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes4.dex*2619
+02-27 20:41:22.797 19292 19292 W tomator2.serve: Found duplicate classes, falling back to extracting from APK : /data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk
+02-27 20:41:22.797 19292 19292 W tomator2.serve: NOTE: This wastes RAM and hurts startup performance.
+02-27 20:41:22.797 19292 19292 W tomator2.serve: Found duplicated class when checking oat files: 'Lcom/squareup/okhttp/Address;' in /data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk and /data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk
+02-27 20:41:22.797 19292 19292 W tomator2.serve: 
+02-27 20:41:22.800 19292 19292 W tomator2.serve: ClassLoaderContext classpath size mismatch. expected=0, found=6 (PCL[] | PCL[/system/framework/android.test.runner.jar*3312018701:/system/framework/android.test.mock.jar*3601177991:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk*3951785253:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes2.dex*738772062:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes3.dex*2541251057:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes4.dex*2619343039];PCL[/system/framework/android.test.runner.jar*3312018701:/system/framework/android.test.mock.jar*3601177991:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk*3951785253:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes2.dex*738772062:/data/app/io.appium.uiautomator2.server.test-XtYt3Dhg5bcDvaJYbURpzA==/base.apk!classes3.dex*2541251057:/data/app/io.appium.uiautomator2.server.
+02-27 20:41:22.800 19292 19292 W tomator2.serve: Found duplicate classes, falling back to extracting from APK : /data/app/io.appium.uiautomator2.server-URmthDrY2d1bvhmYLM-0yQ==/base.apk
+02-27 20:41:22.800 19292 19292 W tomator2.serve: NOTE: This wastes RAM and hurts startup performance.
+02-27 20:41:22.800 19292 19292 W tomator2.serve: Found duplicated class when checking oat files: 'L_COROUTINE/ArtificialStackFrames;' in /data/app/io.appium.uiautomator2.server-URmthDrY2d1bvhmYLM-0yQ==/base.apk and /data/app/io.appium.uiautomator2.server-URmthDrY2d1bvhmYLM-0yQ==/base.apk
+02-27 20:41:22.800 19292 19292 W tomator2.serve: 
+02-27 20:41:22.912 19292 19292 W tomator2.serve: Accessing hidden method Landroid/app/Instrumentation;->execStartActivity(Landroid/content/Context;Landroid/os/IBinder;Landroid/os/IBinder;Landroid/app/Activity;Landroid/content/Intent;ILandroid/os/Bundle;)Landroid/app/Instrumentation$ActivityResult; (greylist, linking, allowed)
+02-27 20:41:22.912 19292 19292 W tomator2.serve: Accessing hidden method Landroid/app/Instrumentation;->execStartActivity(Landroid/content/Context;Landroid/os/IBinder;Landroid/os/IBinder;Ljava/lang/String;Landroid/content/Intent;ILandroid/os/Bundle;)Landroid/app/Instrumentation$ActivityResult; (greylist, linking, allowed)
+02-27 20:41:22.934 19292 19313 W tomator2.serve: Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+02-27 20:41:23.033 19292 19319 W tomator2.serve: Accessing hidden method Ljava/lang/invoke/VarHandle;->storeStoreFence()V (blacklist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->arrayIndexScale(Ljava/lang/Class;)I (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->allocateMemory(J)J (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->freeMemory(J)V (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->arrayBaseOffset(Ljava/lang/Class;)I (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->addressSize()I (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->compareAndSwapInt(Ljava/lang/Object;JII)Z (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->copyMemory(JJJ)V (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getLong(Ljava/lang/Object;J)J (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getInt(Ljava/lang/Object;J)I (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getChar(Ljava/lang/Object;J)C (greylist, linking, allowed)
+02-27 20:41:23.036 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getByte(Ljava/lang/Object;J)B (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getAndAddInt(Ljava/lang/Object;JI)I (greylist, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getByte(J)B (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getInt(J)I (greylist, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getIntVolatile(Ljava/lang/Object;J)I (greylist, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getLong(J)J (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object; (greylist, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getShort(J)S (greylist, linking, allowed)
+02-27 20:41:23.037 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->getShort(Ljava/lang/Object;J)S (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->objectFieldOffset(Ljava/lang/reflect/Field;)J (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putByte(JB)V (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putByte(Ljava/lang/Object;JB)V (greylist,core-platform-api, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putInt(JI)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putLong(JJ)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putOrderedInt(Ljava/lang/Object;JI)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putShort(JS)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->putShort(Ljava/lang/Object;JS)V (greylist, linking, allowed)
+02-27 20:41:23.038 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->storeFence()V (greylist, linking, allowed)
+02-27 20:41:23.039 19292 19319 W tomator2.serve: Accessing hidden method Lsun/misc/Unsafe;->setMemory(JJB)V (greylist, linking, allowed)
+02-27 20:41:23.039 19292 19319 W tomator2.serve: Accessing hidden field Lsun/misc/Unsafe;->theUnsafe:Lsun/misc/Unsafe; (greylist, reflection, allowed)
+02-27 20:41:23.044 19292 19319 W tomator2.serve: Accessing hidden field Lsun/nio/ch/SelectorImpl;->selectedKeys:Ljava/util/Set; (greylist, reflection, allowed)
+02-27 20:41:23.044 19292 19319 W tomator2.serve: Accessing hidden field Lsun/nio/ch/SelectorImpl;->publicSelectedKeys:Ljava/util/Set; (greylist, reflection, allowed)
+02-27 20:41:23.087 19292 19292 W Thread-5: type=1400 audit(0.0:121): avc: denied { read } for name="somaxconn" dev="proc" ino=41958 scontext=u:r:untrusted_app:s0:c154,c256,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0
+02-27 20:41:23.134 19292 19319 W ServerBootstrap: Unknown channel option 'SO_KEEPALIVE' for channel '[id: 0x5688d775]' of type 'class io.netty.channel.socket.nio.NioServerSocketChannel'
+02-27 20:41:23.134 19292 19319 W ServerBootstrap: Unknown channel option 'TCP_NODELAY' for channel '[id: 0x5688d775]' of type 'class io.netty.channel.socket.nio.NioServerSocketChannel'
+02-27 20:41:23.407  2005  2040 E memtrack: Couldn't load memtrack module
+02-27 20:41:23.407  2005  2040 W android.os.Debug: failed to get memory consumption info: -1
+02-27 20:41:23.408  2005  2040 E memtrack: Couldn't load memtrack module
+02-27 20:41:23.409  2005  2040 W android.os.Debug: failed to get memory consumption info: -1
+02-27 20:41:23.648 19292 19322 W tomator2.serve: Accessing hidden field Landroid/app/UiAutomation;->mOnAccessibilityEventListener:Landroid/app/UiAutomation$OnAccessibilityEventListener; (greylist-max-o, reflection, allowed)
+02-27 20:41:23.674 19292 19325 W tomator2.serve: Accessing hidden field Landroid/net/NetworkCapabilities;->mSignalStrength:I (greylist-max-p, reflection, allowed)
+02-27 20:41:23.674 19292 19325 W tomator2.serve: Accessing hidden field Landroid/net/NetworkCapabilities;->mSSID:Ljava/lang/String; (greylist-max-o, reflection, allowed)
+02-27 20:41:23.677 19292 19325 E BluetoothAdapter: Bluetooth binder is null
+02-27 20:41:23.967  2005  2327 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:23.967  2005  2327 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:23.968  2005  2036 E system_server: Invalid ID 0x00000000.
+02-27 20:41:23.975 19337 19337 W lanyal.remindl: Unexpected CPU variant for X86 using defaults: x86_64
+02-27 20:41:23.967 19337 19337 W main    : type=1400 audit(0.0:122): avc: granted { read } for name="u:object_r:net_dns_prop:s0" dev="tmpfs" ino=7397 scontext=u:r:untrusted_app_25:s0:c512,c768 tcontext=u:object_r:net_dns_prop:s0 tclass=file
+02-27 20:41:23.979 19337 19337 E lanyal.remindl: Not starting debugger since process cannot load the jdwp agent.
+02-27 20:41:24.003  2005  2327 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.004  2005  2327 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.006  2005  2033 W ActivityTaskManager: Showing SDK deprecation warning for package com.blanyal.remindly
+02-27 20:41:24.013  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:24.013  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:24.014  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.014  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.014  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.014  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.014 19337 19358 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+02-27 20:41:24.015  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.015  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:24.007 19337 19337 W RenderThread: type=1400 audit(0.0:123): avc: denied { write } for name="property_service" dev="tmpfs" ino=7444 scontext=u:r:untrusted_app_25:s0:c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0
+02-27 20:41:24.022  2005  6051 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+02-27 20:41:24.072 19337 19357 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+02-27 20:41:24.090 19337 19357 W Gralloc3: mapper 3.x is not supported
+02-27 20:41:24.258  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:24.264 19368 19375 W OMXUtils: do not know color format 0x7f000789 = 2130708361
+02-27 20:41:24.266 19368 19375 W OMXUtils: do not know color format 0x7f000789 = 2130708361
+02-27 20:41:24.266  1866  1866 E OMXNodeInstance: getConfig(0xee53e1e0:google.h264.encoder, ConfigLatency(0x6f800005)) ERROR: Undefined(0x80001001)
+02-27 20:41:24.266  1866  1866 E OMXNodeInstance: getConfig(0xee53e1e0:google.h264.encoder, ConfigAndroidVendorExtension(0x6f100004)) ERROR: Undefined(0x80001001)
+02-27 20:41:24.312  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:24.592 19292 19325 W tomator2.serve: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;-><init>()V (greylist-max-o, linking, allowed)
+02-27 20:41:24.593 19292 19325 W tomator2.serve: Accessing hidden method Landroid/view/MotionEvent;->setDisplayId(I)V (greylist, reflection, allowed)
+02-27 20:41:24.599 19292 19325 W tomator2.serve: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mSourceNodeId:J (greylist, reflection, allowed)
+02-27 20:41:24.650  1754  6239 W audio_hw_generic: Not supplying enough data to HAL, expected position 8744381 , only wrote 8744369
+02-27 20:41:24.655 19292 19325 W GestureController: Gestures took longer than expected (42ms >> 16ms), device might be in a busy state.
+02-27 20:41:24.664  2005  2312 E InputDispatcher: Window handle Window{4f66b19 u0 DeprecatedTargetSdkVersionDialog} has no registered input channel
+02-27 20:41:24.700  1782  2482 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:24.715  1782  2482 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.246  1782  1845 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.314  2005 10459 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:25.316  2005 10459 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:25.323 19337 19337 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@398b9d6
+02-27 20:41:25.334  2005  2040 E memtrack: Couldn't load memtrack module
+02-27 20:41:25.334  2005  2040 W android.os.Debug: failed to get memory consumption info: -1
+02-27 20:41:25.336  1782  1851 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.348  1782  1851 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.435  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:25.435  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:25.462  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.479  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.530  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.543  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.556  1782  2482 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.570  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.582  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:25.979 19337 19351 W System  : A resource failed to call close. 
+02-27 20:41:25.980 19337 19351 W System  : A resource failed to call close. 
+02-27 20:41:25.984  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:26.180  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:26.260  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:26.479  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:26.778  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.045  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.063  1782  2482 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.079  1782  2482 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.097  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.119  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.133  1782  2068 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.146  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.180  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.196  1782  2068 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.212  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.229  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.245  1782  2068 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.267  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.295  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.396  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:27.896  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.019  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.037  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.078  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.428  1754  1849 W audio_hw_generic: Not supplying enough data to HAL, expected position 9075848 , only wrote 8910941
+02-27 20:41:28.576  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.773  1754  6239 W audio_hw_generic: Not supplying enough data to HAL, expected position 8911006 , only wrote 8910941
+02-27 20:41:28.775  2005  3106 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:28.791  2005  3106 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:28.796  1782  2068 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.815  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.817  2005  3106 E ClipboardService: Denying clipboard access to com.blanyal.remindly, application is not in focus neither is a system service for user 0
+02-27 20:41:28.828  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.859  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:28.859  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:28.860  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:28.861  2005  2036 W InputReader: Device has associated, but no associated display id.
+02-27 20:41:28.861  1782  2113 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.873  1782  1845 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+02-27 20:41:28.932  1782  1845 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
