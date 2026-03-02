@@ -1973,3 +1973,8 @@
 03-02 16:37:55.440  2577  3642 E GmsTaskScheduler: sendWakeUpEvent called on SchedulerClientBroadcastStrategy
 03-02 16:37:58.713  1908  1908 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
 03-02 16:37:58.813  1935  1935 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+03-02 16:38:40.247  2009  2039 E memtrack: Couldn't load memtrack module
+03-02 16:38:58.774  1908  1908 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+03-02 16:38:58.863  1935  1935 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+03-02 16:39:58.836  1908  1908 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+03-02 16:39:58.880  1935  1935 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
